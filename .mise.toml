@@ -3,4 +3,4 @@
 [tools]
 java = "corretto-25.0"
 bun = "1.5"
-uv = "0.13"
+uv = "0.14"
